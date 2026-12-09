@@ -1,0 +1,21 @@
+{
+  "name": "Juz Amma Lengkap",
+  "short_name": "Juz Amma",
+  "description": "Al-Qur'an Juz 30 + Al-Fatihah, Murottal 4 Qari, Asmaul Husna, Bacaan Doa & Dzikir, Tracker Hafalan & Kuis Sambung Ayat.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0B1411",
+  "theme_color": "#0A5C45",
+  "icons": [
+    {
+      "src": "assets/images/ic_launcher.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/ic_juzamma_fg.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

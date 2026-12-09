@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0A5C45" />
+  <meta name="description" content="Juz Amma Lengkap — Al-Qur'an Juz 30 & Al-Fatihah, Murottal 4 Qari, 99 Asmaul Husna, Bacaan Doa & Dzikir, Tracker Hafalan, serta Kuis Sambung Ayat." />
+  <title>Juz Amma Lengkap — Web View</title>
+  <link rel="icon" type="image/png" href="assets/images/ic_launcher.png" />
+  <link rel="apple-touch-icon" href="assets/images/ic_juzamma_fg.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar" id="topBar"></header>
+    <main class="screen-body" id="appMain"></main>
+  </div>
+
+  <div class="mini-player hidden" id="miniPlayer">
+    <button class="player-btn" id="btnPrevTrack" aria-label="Sebelumnya"></button>
+    <button class="player-btn primary" id="btnTogglePlay" aria-label="Putar atau Jeda"></button>
+    <button class="player-btn" id="btnNextTrack" aria-label="Berikutnya"></button>
+    <div class="mini-player-meta">
+      <div class="mini-player-title" id="playerTitle">Murottal</div>
+      <div class="mini-player-sub" id="playerSub">Siap diputar</div>
+    </div>
+    <button class="player-btn" id="btnRepeatTrack" aria-label="Mode Ulang"></button>
+    <button class="player-btn" id="btnClosePlayer" aria-label="Tutup Pemutar"></button>
+  </div>
+
+  <nav class="bottom-nav" id="bottomNav" aria-label="Navigasi Utama"></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
